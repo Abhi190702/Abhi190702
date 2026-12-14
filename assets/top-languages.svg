@@ -15,9 +15,9 @@
   <g clip-path="url(#barClip)">
     <rect x="24" y="80" width="186" height="14" fill="#3178c6"/>
 <rect x="210" y="80" width="152" height="14" fill="#f1e05a"/>
-<rect x="362" y="80" width="66" height="14" fill="#3572A5"/>
-<rect x="428" y="80" width="16" height="14" fill="#563d7c"/>
-<rect x="444" y="80" width="27" height="14" fill="#8b949e"/>
+<rect x="362" y="80" width="67" height="14" fill="#3572A5"/>
+<rect x="429" y="80" width="17" height="14" fill="#563d7c"/>
+<rect x="446" y="80" width="25" height="14" fill="#8b949e"/>
   </g>
   <defs>
     <clipPath id="barClip"><rect x="24" y="80" width="447" height="14" rx="7"/></clipPath>
@@ -26,12 +26,12 @@
     <circle cx="30" cy="117" r="5" fill="#3178c6"/>
     <text x="42" y="121" fill="#c9d1d9">TypeScript 41.7%</text>
     <circle cx="30" cy="139" r="5" fill="#f1e05a"/>
-    <text x="42" y="143" fill="#c9d1d9">JavaScript 33.9%</text>
+    <text x="42" y="143" fill="#c9d1d9">JavaScript 34.0%</text>
     <circle cx="30" cy="161" r="5" fill="#3572A5"/>
-    <text x="42" y="165" fill="#c9d1d9">Python 14.9%</text>
+    <text x="42" y="165" fill="#c9d1d9">Python 15.0%</text>
     <circle cx="256" cy="117" r="5" fill="#563d7c"/>
     <text x="268" y="121" fill="#c9d1d9">CSS 3.7%</text>
     <circle cx="256" cy="139" r="5" fill="#8b949e"/>
-    <text x="268" y="143" fill="#c9d1d9">Other 5.8%</text>
+    <text x="268" y="143" fill="#c9d1d9">Other 5.6%</text>
   </g>
 </svg>
